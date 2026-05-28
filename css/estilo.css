@@ -1,0 +1,356 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: none;
+}
+
+body{
+    background-color: #FFF6D2;
+}
+
+/* #### NAVBAR #### */
+
+#logotipo{
+    margin-left: 30px;
+    margin-top: 6px;
+    margin-right: 20px;
+    float: left;
+    filter: drop-shadow(3px 3px 3px);
+}
+
+#IA{
+    float: right;
+    margin-left: 30px;
+    margin-top: 6px;
+    margin-right: 20px;
+    filter: drop-shadow(3px 3px 3px);
+}
+
+header{
+    width: 100%;
+    height: 75px;
+    background-color: #3D5700;
+    position: fixed;
+    font-family: "Bagel Fat One", system-ui;
+    float: inline-start;
+    z-index: 9999;
+}
+
+nav{
+    font-size: 19px;
+    height: 70px;
+}
+
+nav ul{
+    list-style-type: none;
+    margin-bottom: 5px;
+}
+
+nav ul li {
+    float: left;
+    margin-left: 15px;
+    padding: 0px 30px;/*espaçamento interno*/
+    color: #D8FF7E;
+    line-height: 3.2;
+}
+
+nav ul .btnnav:hover{
+    background-color: rgba(0, 0, 0, 0.137);
+    border-radius: 10px;
+}
+
+/* ##### MAIN ##### */
+
+/* Efeito de deslizar da esquerda para direita */
+
+#letreiro{
+    background-color: #253500;
+    float: left;
+    margin-top: 75px;
+    width: 100%;
+    height: 60px;
+    color: #3D5700;
+}
+
+#letreiro::before {
+    font-family: "Bagel Fat One", system-ui;
+    font-size: 32px;
+  content: "● KAPRO CONVINIENCE STORE ● KAPRO CONVINIENCE STORE ● KAPRO CONVINIENCE STORE ● KAPRO CONVINIENCE STORE ● ";
+  position: absolute;
+  animation: deslizarInfinito 20s linear infinite;
+}
+
+@keyframes deslizarInfinito {
+  0% {
+    transform: translateX(100%);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+/* ### BANNER CARROSEL ### */
+
+#carouselExampleIndicators{
+    width: 1440px;
+    height: 752px;
+    margin-left: 225px;
+}
+
+.carousel-control-prev-icon{
+    background-color: #F2792E;
+    border-radius: 50%;
+    width: 70px;
+    height: 70px;
+    margin-top: 250px;
+}
+
+.carousel-control-next-icon{
+    background-color: #F2792E;
+    border-radius: 50%;
+    width: 70px;
+    height: 70px;
+    padding: 10px 10px 10px 10px;
+    margin-top: 250px;
+}
+
+.carousel-inner{
+    width: 1440px;
+    height: 752px;
+}
+
+.carousel-indicators {
+    bottom: -120px;
+}
+
+
+/* ### SOBRE ### */
+
+#sobre{
+    margin-top: 150px;
+    width: 100%;
+    height: 1029px;
+}
+
+#sobre h1{
+    font-family: "Bagel Fat One";
+    float: left;
+    font-size: 128px;
+    padding: -30px;
+    padding-left: 50px;
+    padding-top: 65px;
+    margin-top: -16px;
+    color: #3D5700;
+    width: 100%;
+    height: 30px;
+    background-color: #A1C74A;
+}
+#sobre h3{
+    font-family: "Bagel Fat One";
+    font-size: 96px;
+    margin-left: 500px;
+    padding-top: 150px;
+    color: #6C9A00;
+    filter: drop-shadow(6px 10px 1px rgba(163, 192, 0, 0.507) );
+}
+
+#sobre article{
+    font-family: "Coustard";
+    font-size: 40px;
+    width: 1278px;
+    height: 678px;
+    text-align: center;
+    color: #3D5700;
+    margin-left: 290px;
+}
+
+/* ### OFERTAS ### */
+
+#ofertas{
+    width: 100%;
+    height: 1029px;
+}
+
+#ofertas h1{
+    font-family: "Bagel Fat One";
+    color: #F2792E;
+    font-size: 96px;
+    background-color: #F2DB2E;
+    width: 100%;
+    height: 229px;
+    padding: 50px 0px 50px 200px;
+    margin-bottom: 70px;
+    animation: piscarCores 1s infinite alternate;
+}
+
+@keyframes piscarCores {
+  0% { color: #ff00ff; }
+  50% { color:  #F2792E;} 
+  100% { color: #00ff0d; } 
+}
+
+#ofertas-img{
+    margin-right: 55px;
+    margin-left: 55px;
+}
+
+#cardamagens{
+    margin-left: 225px;
+}
+
+.cards{
+    width: 319px;
+    height: 313px;
+    background-color: #C7BF88;
+    border-radius: 30%;
+    float: left;
+    padding-left: 39px;
+    margin-right: 50px;
+    margin-top: 20px;
+}
+
+.cards img{
+    width: 242px;
+    height: 431px;
+    border-radius: 50px;
+    margin-top: -50px;
+}
+
+#ofertas h4{
+    font-family: "Baloo Bhai 2";
+    font-size: 48px;
+    color: #6C9A00;
+}
+
+#ofertas article{
+    text-align: right;
+    float: right;
+    width: 1197px;
+    height: 224px;
+    margin-right: 50px;
+    margin-top: 90px;
+}
+
+#ofertas p{
+    font-family: "Coustard";
+    font-size: 40px;
+    color: #3D5700;
+}
+
+/* ### CONTATO ### */
+
+#contato hr{
+    margin-bottom: 16px;
+}
+
+#contato h2{
+    font-family: "Bagel Fat One";
+    font-size: 96px;
+    color: #253500;
+    float: right;
+    margin-bottom: 50px;
+    margin-right: 50px;
+    filter: drop-shadow(6px 10px 1px rgba(110, 129, 0, 0.507) );
+}
+
+#btn-whatsapp{
+    float: right;
+    margin-right: 10px;
+    margin-top: 45px;
+}
+
+#contato h3{
+    font-family: "Baloo Bhai 2";
+    font-size: 40px;
+    color: #A1C74A;
+    float: right;
+    margin-right: 40px;
+    margin-top: 45px;
+}
+
+#contato section{
+    color: #F2792E;
+    font-family: "Baloo Bhai 2";
+    font-size: 70px;
+    font-weight: 471px;
+    text-align: center;
+    margin-left: 18px;
+    margin-top: 846px;
+}
+
+#fachada{
+    margin-left: 50px;
+    margin-right: 50px;
+    float: left;
+    width: 718px;
+    height: 479px;
+}
+
+#mapa{
+    float: right;
+    margin-right: 50px;
+}
+
+#logozao{
+    float: right;
+    margin-right: 110px;
+    margin-top: 50px;
+}
+
+#conteiner{
+    width: 100%;
+    height: 550px;
+    background-color: #C7BF88;
+    float: left;
+    padding-top: 35px;
+}
+
+#formulario{
+    font-family: "Baloo Bhai 2";
+    width: 900px;
+    height: 500px;
+    float: right;
+    margin-right: 50px;
+    margin-bottom: 20px;
+    margin-top: 50px;
+    background-color: #bdb58333;
+    border-radius: 30px;
+    padding: 25px 25px 25px 25px;
+}
+
+#seta{
+    float: left;
+    margin-bottom: 159px;
+    margin-left: 250px;
+}
+
+/* ### FOOTER ### */
+
+footer{
+    background-color: #253500;
+    float: inline-end;
+    font-family: "Baloo Bhai 2";
+    width: 100%;
+    height: 186px;
+    color: rgba(255, 255, 255, 0.671);
+    text-align: center;
+}
+
+#copyright{
+    margin-top: 30px;
+}
+
+#social-midia{
+    margin-left: 765px;
+}
+
+.redes-sociais{
+    margin-left: 50px;
+    float: left
+}
+
+.redes-sociais img{
+    width: 30px;
+    height: 30px;
+}
